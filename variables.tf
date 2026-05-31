@@ -41,6 +41,7 @@ variable "db_username" {
 variable "db_password" {
   type        = string
   description = "The database password"
+  sensitive   = true
 }
 
 variable "db_parameter_group_name" {

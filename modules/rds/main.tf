@@ -9,3 +9,8 @@ resource "aws_db_instance" "default" {
   parameter_group_name = var.db_parameter_group_name
   skip_final_snapshot  = true
 }
+
+output "endpoint" {
+  description = "Connection endpoint for the RDS instance"
+  value       = aws_db_instance.default.endpoint
+}
